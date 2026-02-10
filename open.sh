@@ -1397,8 +1397,8 @@ ${Yellow}╭━━━╮╱╱╱╱╱╱╱╭╮╱╱╭┳━━━┳━�
 ╱╱╱╱┃┃
 ╱╱╱╱╰╯${Font_color_suffix}"
 	echo ""
-	echo "———————————— Salam Script Eyesi Fred Creator ———————————"
-    echo "———— Telegram habarlaşmak üçin t.me/Fred_service ————"
+	echo "———————————— Salam Script Eyesi nobatow_3 ———————————"
+    echo "———— Telegram habarlaşmak üçin t.me/nobatow_3 ————"
 	echo ""
 	echo "Menular :)"
 	echo "Name etmek isleyaniz?"
